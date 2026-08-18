@@ -1,0 +1,17 @@
+{
+  "name": "pdf-qa-app",
+  "version": "1.0.0",
+  "description": "Upload a PDF, a locally-run open-weight LLM learns it, then ask questions about it. No cloud AI APIs.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.0",
+    "ollama": "^0.6.0",
+    "pdfjs-dist": "^6.2.108"
+  }
+}
